@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blacktop Drift</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="gameCanvas" aria-label="3D drifting game"></canvas>
+
+    <div class="ui-shell">
+      <aside class="garage-panel">
+        <div class="eyebrow">Standalone Browser Game</div>
+        <h1>Blacktop Drift</h1>
+        <p class="intro">
+          Slide four blacked-out icons around a neon test circuit. Pick a car,
+          build angle, and hold the drift as long as you can.
+        </p>
+
+        <div class="section-label">Garage</div>
+        <div id="carGrid" class="car-grid" role="list"></div>
+
+        <div id="carDetails" class="car-details"></div>
+      </aside>
+
+      <div class="overlay-stack">
+        <section class="hud-panel">
+          <div class="hud-chip">
+            <span class="hud-label">Speed</span>
+            <span id="speedValue" class="hud-value">0 mph</span>
+          </div>
+          <div class="hud-chip">
+            <span class="hud-label">Combo</span>
+            <span id="comboValue" class="hud-value">1.0x</span>
+          </div>
+          <div class="hud-chip">
+            <span class="hud-label">Score</span>
+            <span id="scoreValue" class="hud-value">0</span>
+          </div>
+          <div class="hud-chip">
+            <span class="hud-label">Camera</span>
+            <span id="cameraValue" class="hud-value">Chase</span>
+          </div>
+          <div class="hud-chip">
+            <span class="hud-label">Time</span>
+            <span id="timeValue" class="hud-value">Night</span>
+          </div>
+        </section>
+
+        <section class="status-panel">
+          <div class="status-line">
+            <span class="status-label">Car</span>
+            <span id="carNameValue" class="status-value">Corvette C5</span>
+          </div>
+          <div class="status-line">
+            <span class="status-label">Track</span>
+            <span id="trackValue" class="status-value">Lined up</span>
+          </div>
+          <div class="status-line">
+            <span class="status-label">Drift</span>
+            <span id="driftValue" class="status-value">Warm the tires</span>
+          </div>
+          <div class="status-line">
+            <span class="status-label">Mode</span>
+            <span id="modeValue" class="status-value">Grip</span>
+          </div>
+        </section>
+
+        <section class="controls-panel">
+          <div class="section-label">Controls</div>
+          <p><kbd>WASD</kbd> or <kbd>Arrow Keys</kbd> to drive and steer.</p>
+          <p><kbd>Shift</kbd> holds drift, <kbd>C</kbd> changes camera, <kbd>T</kbd> cycles time, <kbd>R</kbd> resets.</p>
+          <div class="section-label mode-label">Time Of Day</div>
+          <div id="timeModeButtons" class="time-mode-row" role="list"></div>
+        </section>
+      </div>
+    </div>
+
+    <script src="game.js"></script>
+  </body>
+</html>
